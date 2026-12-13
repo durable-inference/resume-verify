@@ -49,7 +49,8 @@ two runs differ slightly (32/28 vs 33/27).
    set, or when the messages contain media; in those cases the conversation is rendered again, so
    finding 2 returns.
 5. **Without batch invariance, even a perfect resume diverges.** B first differs from the baseline a
-   median of 88 tokens after the cut. This is numeric (prefill vs decode, batch shape), not a resume
+   median of 68 tokens after the cut across the 38 of 60 resumes that
+   diverged (88 for cuts made during reasoning). This is numeric (prefill vs decode, batch shape), not a resume
    bug. Production should not expect identical output; tests need `VLLM_BATCH_INVARIANT=1`.
 6. **No retokenization drift in text mode for cuts in content.** The re-rendered prompt matched 28/28
    and 27/27. This held only for this model and these prompts.

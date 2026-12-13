@@ -20,7 +20,7 @@ vLLM 0.35.0, Qwen/Qwen3-1.7B with `--reasoning-parser qwen3`, `VLLM_BATCH_INVARI
 
 - With batch invariance on, a token-exact resume reproduces the uninterrupted output token for token. The uninterrupted output can therefore serve as a test oracle.
 - Text resume closes the reasoning block. Qwen3's template renders `\n</think>\n\n` after the partial reasoning, so the model stops reasoning and answers. The response is still a 200.
-- With batch invariance off, even token-exact resumes diverge, a median of 88 tokens after the cut. The cause is numeric, not resume logic.
+- With batch invariance off, even token-exact resumes diverge: 38 of 60 did, a median of 68 tokens after the cut (88 for cuts made during reasoning). The cause is numeric, not resume logic.
 
 The findings, caveats, and gaps are in [RESULTS.md](RESULTS.md). The raw per-resume records are in [results/](results/). The batch-invariance-off run (`results_bi0.jsonl`) predates method C.
 
