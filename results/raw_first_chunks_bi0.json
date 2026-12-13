@@ -1,0 +1,143 @@
+[
+ {
+  "id": "chatcmpl-96e58856dcb5366a",
+  "object": "chat.completion.chunk",
+  "created": 1797120068,
+  "model": "Qwen/Qwen3-1.7B",
+  "choices": [
+   {
+    "index": 0,
+    "delta": {
+     "role": "assistant",
+     "content": ""
+    },
+    "logprobs": null,
+    "finish_reason": null
+   }
+  ],
+  "prompt_token_ids": [
+   151644,
+   872,
+   198,
+   32,
+   5426,
+   10901,
+   518,
+   220,
+   18,
+   25,
+   19,
+   15,
+   8836,
+   323,
+   34192,
+   220,
+   17,
+   16,
+   15,
+   13136,
+   518,
+   220,
+   23,
+   19,
+   13136,
+   7530,
+   13,
+   3197,
+   1558,
+   432,
+   17331,
+   30,
+   81917,
+   26753,
+   13,
+   151645,
+   198,
+   151644,
+   77091,
+   198
+  ],
+  "prompt_text": null
+ },
+ {
+  "id": "chatcmpl-96e58856dcb5366a",
+  "object": "chat.completion.chunk",
+  "created": 1797120068,
+  "model": "Qwen/Qwen3-1.7B",
+  "choices": [
+   {
+    "index": 0,
+    "delta": {},
+    "logprobs": null,
+    "finish_reason": null,
+    "token_ids": [
+     151667
+    ]
+   }
+  ],
+  "kv_transfer_params": null
+ },
+ {
+  "id": "chatcmpl-96e58856dcb5366a",
+  "object": "chat.completion.chunk",
+  "created": 1797120068,
+  "model": "Qwen/Qwen3-1.7B",
+  "choices": [
+   {
+    "index": 0,
+    "delta": {
+     "reasoning": "\n"
+    },
+    "logprobs": null,
+    "finish_reason": null,
+    "token_ids": [
+     198
+    ]
+   }
+  ],
+  "kv_transfer_params": null
+ },
+ {
+  "id": "chatcmpl-96e58856dcb5366a",
+  "object": "chat.completion.chunk",
+  "created": 1797120068,
+  "model": "Qwen/Qwen3-1.7B",
+  "choices": [
+   {
+    "index": 0,
+    "delta": {
+     "content": "."
+    },
+    "logprobs": null,
+    "finish_reason": null,
+    "token_ids": [
+     13
+    ]
+   }
+  ],
+  "kv_transfer_params": null
+ },
+ {
+  "id": "chatcmpl-96e58856dcb5366a",
+  "object": "chat.completion.chunk",
+  "created": 1797120068,
+  "model": "Qwen/Qwen3-1.7B",
+  "choices": [
+   {
+    "index": 0,
+    "delta": {
+     "content": ""
+    },
+    "logprobs": null,
+    "finish_reason": "stop",
+    "stop_reason": null,
+    "token_ids": [
+     151645
+    ],
+    "weight_versions": null
+   }
+  ],
+  "system_fingerprint": "vllm-0.35.0-26454447",
+  "kv_transfer_params": null
+ }
+]
